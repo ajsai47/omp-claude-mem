@@ -1,0 +1,43 @@
+{
+  "name": "@ajsai47/omp-claude-mem",
+  "version": "0.1.0",
+  "description": "1-command persistent memory plugin for Oh My Pi (omp) powered by Claude-Mem (lifecycle hooks, MCP server, and 3-step progressive disclosure skill)",
+  "author": "ajsai47",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/thedotmack/claude-mem",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajsai47/omp-claude-mem.git"
+  },
+  "keywords": [
+    "oh-my-pi",
+    "omp-plugin",
+    "claude-mem",
+    "mcp",
+    "memory",
+    "persistent-memory"
+  ],
+  "type": "module",
+  "files": [
+    "src",
+    "skills",
+    ".mcp.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "omp": {
+    "name": "claude-mem",
+    "description": "Persistent cross-session memory via Claude-Mem (automatic session hooks, local stdio MCP server, and 3-step recall skill)",
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}

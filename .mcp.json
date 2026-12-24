@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "claude-mem": {
+      "enabled": true,
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "claude-mem@17.18.1",
+        "mcp"
+      ]
+    }
+  }
+}
