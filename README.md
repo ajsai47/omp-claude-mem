@@ -4,9 +4,9 @@
 
 Install persistent cross-session memory, automatic lifecycle capture/recall hooks, the pinned **Claude-Mem** MCP server, and the progressive-disclosure recall skill into [Oh My Pi (`omp`)](https://github.com/can1357/oh-my-pi) in **one command** — with zero manual `~/.omp/agent/mcp.json` or hook file edits.
 
+- **Claude-Mem Homepage:** [`https://github.com/thedotmack/claude-mem`](https://github.com/thedotmack/claude-mem)
 - **Author:** [`ajsai47`](https://github.com/ajsai47)
 - **Package Repository:** `https://github.com/ajsai47/omp-claude-mem`
-- **Claude-Mem Homepage:** [`https://github.com/thedotmack/claude-mem`](https://github.com/thedotmack/claude-mem)
 - **Pinned Transports:**
   - Local stdio MCP (auto-registered via `.mcp.json`): `npx -y claude-mem@17.18.1 mcp` (Node.js `^20.19.0 || >=22.12.0` + Bun `>=1.2.16`; zero API key for local SQLite/FTS5 reads)
   - Hosted Streamable-HTTP MCP (optional override in `~/.omp/agent/mcp.json`): `https://cmem.ai/api/mcp` (OAuth 2.1 PKCE + RFC 7591 DCR at `https://cmem.ai/oauth/register`; authorize with `/mcp reauth claude-mem`)

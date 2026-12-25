@@ -161,6 +161,9 @@ export function createClaudeMemExtension(options: ClaudeMemExtensionOptions = {}
 
 		async function request(rt: RuntimeTarget, path: string, init: RequestInit = {}): Promise<Response> {
 			const headers = new Headers(init.headers);
+			if (rt.mode === "worker" && !headers.has("User-Agent")) {
+				headers.set("User-Agent", "claude-mem-omp/0.1.0");
+			}
 			if (rt.mode === "server") {
 				headers.set("Authorization", `Bearer ${rt.apiKey}`);
 			} else if (rt.token) {
